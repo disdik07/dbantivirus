@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.18.03",
-  "release_date": "2026-12-18",
+  "version": "2026.12.19.03",
+  "release_date": "2026-12-19",
   "signatures_count": 4,
   "changelog": "Pembaruan database multi-sumber: MalwareBazaar + ThreatFox + ClamAV Cisco. Total 4 ancaman aktif siap dideteksi.",
-  "download_url": "https://disdik07.github.io/dbantivirus/updates/signatures_update_2026.12.18.03.json",
-  "sha256": "3b9c37a6f71442d6aee4408c5c91da277ab44a07f8d14e2b7000872a786a4716",
+  "download_url": "https://disdik07.github.io/dbantivirus/updates/signatures_update_2026.12.19.03.json",
+  "sha256": "315c470f3658de8d413100bf46d50b5fcf93f104e25c3de3f33a4cdba7324e55",
   "format": "json"
 }
